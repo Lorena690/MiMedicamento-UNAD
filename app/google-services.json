@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292299250703",
+    "project_id": "mimedicamento-d7dfb",
+    "storage_bucket": "mimedicamento-d7dfb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292299250703:android:3a9d1bf6e77dd27d71977a",
+        "android_client_info": {
+          "package_name": "com.unad.mimedicamento"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB09__01U4kjWVBRNhjyLodbZCPsXeVi1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
