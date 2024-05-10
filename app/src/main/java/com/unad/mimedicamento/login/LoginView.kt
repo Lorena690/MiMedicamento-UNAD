@@ -31,6 +31,7 @@ import androidx.constraintlayout.compose.ConstraintLayout
 import androidx.navigation.NavHostController
 import com.unad.mimedicamento.R
 import com.unad.mimedicamento.routing.Screen
+import com.unad.mimedicamento.ui.theme.BlueBackground
 import com.unad.mimedicamento.ui.theme.Purple80
 import com.unad.mimedicamento.ui.theme.Typography
 
@@ -50,7 +51,7 @@ fun Login(
     Surface(
         modifier = Modifier
             .fillMaxSize()
-            .padding(0.dp), color = Purple80
+            .padding(0.dp), color = BlueBackground
     ) {
         ConstraintLayout(modifier = modifier.fillMaxSize()) {
             val (logo, title, userField, passwordField, button, buttonCrearCuenta) = createRefs()
